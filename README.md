@@ -5,7 +5,14 @@
 5 engoy the system
 there is english and arabic in system
 the sysytem generate with ai Support
-made by saeed hamad alshehhi
+made by saeed 
+
+
+
+
+
+
+
 فك ضغط spc2 
 شغل Instal bat 
 اضف العابك 
@@ -13,4 +20,4 @@ made by saeed hamad alshehhi
 استمتع بالنضام
 توجد اللغه العربيه والانجليزيه 
 لقد تم انشاء هذا النضام بمساعده الذكاء الاصطناعي 
-صنع من : سعيد حمد الشحي
+صنع من : سعيد 
